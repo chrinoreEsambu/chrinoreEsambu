@@ -28,8 +28,8 @@ Currently improving my skills in software architecture, API design, and scalable
 <ul>
   <li>
     🦺 Currently building
-    <a href="https://www.harara.tn/" target="_blank">
-      harara.tn
+    <a href="https://github.com/chrinoreEsambu" target="_blank">
+      comming soon
     </a>
   </li>
 </ul>
@@ -170,6 +170,14 @@ Currently improving my skills in software architecture, API design, and scalable
       SahraOpenFin
     </a>
     - Open Banking platform
+  </li>
+
+  <li>
+    🛒 
+    <a href="https://hararashop.netlify.app/" target="_blank">
+      harara.tn
+    </a>
+    - E-commerce platform
   </li>
 </ul>
 <!-- ¯\_(ツ)_/¯ -->
